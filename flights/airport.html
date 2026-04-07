@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select an Airport</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .airport-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .airport-item {
+            padding: 10px;
+            margin: 5px;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .airport-item:hover {
+            background-color: #e0e0e0;
+        }
+
+        .selected {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        #selected-airport {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body background="flight5.jpg">
+    <header>
+        <h1>Select Your Airport</h1>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Choose an Airport</h2>
+            <ul class="airport-list" id="airport-list">
+                <li class="airport-item" data-airport="hyderabad Airport 1">Dhagara Airport 1</li>
+                <li class="airport-item" data-airport="mumbai Airport 2">Dhagara Airport 2</li>
+                <li class="airport-item" data-airport="vijayawada Airport 3">Dhagara Airport 3</li>
+                <li class="airport-item" data-airport="thamilnadu Airport 4">Dhagara Airport 4</li>
+                <li class="airport-item" data-airport="macherla Airport 5">Dhagara Airport 5</li>
+            </ul>
+
+            <div id="selected-airport">
+                <p><strong>Selected Airport: </strong><span id="airport-name">None</span></p>
+            </div>
+
+            <button id="proceed-button" disabled> available flights</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Flight Booking System</p>
+    </footer>
+
+    <script>
+        // Get the list of airport items and the button
+        const airportList = document.getElementById('airport-list');
+        const proceedButton = document.getElementById('proceed-button');
+        const airportNameSpan = document.getElementById('airport-name');
+
+        // Add event listener to each airport item
+        airportList.addEventListener('click', function(event) {
+            if (event.target && event.target.matches('.airport-item')) {
+                // Remove "selected" class from all items
+                const items = document.querySelectorAll('.airport-item');
+                items.forEach(item => item.classList.remove('selected'));
+
+                // Add "selected" class to the clicked airport item
+                event.target.classList.add('selected');
+
+                // Update the selected airport name
+                const selectedAirport = event.target.getAttribute('data-airport');
+                airportNameSpan.textContent = selectedAirport;
+
+                // Enable the proceed button
+                proceedButton.disabled = false;
+
+                // Store selected airport (for later use)
+                selectedAirportForProceed = selectedAirport;
+            }
+        });
+
+        // Add event listener to proceed button
+        proceedButton.addEventListener('click', function() {
+            const selectedAirport = airportNameSpan.textContent;
+            if (selectedAirport !== 'None') {
+                // Redirect to the source-destination page, passing the selected airport
+                window.location.href = `available-flights.html?airport=${encodeURIComponent(selectedAirport)}`;
+            }
+        });
+    </script>
+</body>
+</html>

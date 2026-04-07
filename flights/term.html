@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Booking - Terms & Conditions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('flight12.jpg');
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        .accept-btn {
+            background-color: #007bff;
+            padding: 10px 20px;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .accept-btn:hover {
+            background-color: #0056b3;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        li strong {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flight Booking - Terms and Conditions</h1>
+
+    <h3>Terms & Conditions</h3>
+    <ul>
+        <li><strong>Luggage Allowance:</strong> Each passenger is allowed 20 kg of checked luggage. Hand luggage should not exceed 7 kg.</li>
+        <li><strong>Cancellation Policy:</strong> You can cancel up to 24 hours before departure. Cancellation fees may apply.</li>
+        <li><strong>Flight Delays:</strong> We are not responsible for delays caused by weather, air traffic control, or mechanical issues. In case of delays, we will assist with rebooking or compensation.</li>
+        <li><strong>Refund Policy:</strong> Refunds are available for fully refundable tickets, subject to a processing fee. Non-refundable tickets are not eligible for a refund.</li>
+        <li><strong>Change of Flight:</strong> You can change your flight for a fee, subject to availability. The fee depends on the type of ticket purchased.</li>
+        <li><strong>Security and Safety:</strong> Passengers must comply with all airport security and safety regulations. Failure to comply may result in denied boarding.</li>
+        <li><strong>Age Restrictions:</strong> Children under the age of 2 years must travel on an adult's lap, and infants are not assigned a separate seat.</li>
+        <li><strong>Travel Insurance:</strong> We recommend purchasing travel insurance. We are not responsible for lost luggage, medical emergencies, or trip cancellations.</li>
+    </ul>
+
+    <button class="accept-btn" id="accept-btn">Accept Terms & Continue</button>
+
+    <script>
+        document.getElementById('accept-btn').addEventListener('click', function() {
+            alert('You have accepted the terms. Proceeding to payment...');
+            window.location.href = 'payment.html';  // Redirect to the payment page
+        });
+    </script>
+</body>
+</html>

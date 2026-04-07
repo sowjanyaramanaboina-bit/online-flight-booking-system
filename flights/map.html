@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Booking - Terms & Conditions</title>
+    <style>
+        /* Basic styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+
+        /* Button styling */
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        /* Modal Styling */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        .modal-content {
+            background-color: #fff;
+            margin: 10% auto;
+            padding: 20px;
+            width: 60%;
+            max-width: 700px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+        }
+
+        .close-btn {
+            color: #aaa;
+            font-size: 30px;
+            font-weight: bold;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            cursor: pointer;
+        }
+
+        .close-btn:hover, .close-btn:focus {
+            color: black;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        li strong {
+            color: #333;
+        }
+
+        /* Accept button styling */
+        .accept-btn {
+            background-color: #007bff;
+            padding: 10px 20px;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .accept-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flight Ticket Booking - Terms and Conditions</h1>
+
+    <!-- Button to Open Terms Modal -->
+    <button id="terms-btn">View Terms & Conditions</button>
+
+    <!-- Modal for Terms & Conditions -->
+    <div id="terms-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-btn">&times;</span>
+            <h2>Terms and Conditions</h2>
+            <ul>
+                <li><strong>Luggage Allowance:</strong> Each passenger is allowed 20 kg of checked luggage. Hand luggage should not exceed 7 kg.</li>
+                <li><strong>Cancellation Policy:</strong> You can cancel up to 24 hours before departure. Cancellation fees may apply.</li>
+                <li><strong>Flight Delays:</strong> We are not responsible for delays caused by weather, air traffic control, or mechanical issues. In case of delays, we will assist with rebooking or compensation.</li>
+                <li><strong>Refund Policy:</strong> Refunds are available for fully refundable tickets, subject to a processing fee. Non-refundable tickets are not eligible for a refund.</li>
+                <li><strong>Change of Flight:</strong> You can change your flight for a fee, subject to availability. The fee depends on the type of ticket purchased.</li>
+                <li><strong>Security and Safety:</strong> Passengers must comply with all airport security and safety regulations. Failure to comply may result in denied boarding.</li>
+                <li><strong>Age Restrictions:</strong> Children under the age of 2 years must travel on an adult's lap, and infants are not assigned a separate seat.</li>
+                <li><strong>Travel Insurance:</strong> We recommend purchasing travel insurance. We are not responsible for lost luggage, medical emergencies, or trip cancellations.</li>
+            </ul>
+            <button class="accept-btn" id="accept-btn">Accept Terms & Continue</button>
+        </div>
+    </div>
+
+    <script>
+        // Get modal and elements
+        const termsModal = document.getElementById('terms-modal');
+        const termsBtn = document.getElementById('terms-btn');
+        const closeBtn = document.getElementById('close-btn');
+        const acceptBtn = document.getElementById('accept-btn');
+
+        // Open the Terms & Conditions modal
+        termsBtn.addEventListener('click', function() {
+            termsModal.style.display = 'block';
+        });
+
+        // Close the Terms & Conditions modal
+        closeBtn.addEventListener('click', function() {
+            termsModal.style.display = 'none';
+        });
+
+        // Accept the terms and proceed
+        acceptBtn.addEventListener('click', function() {
+            alert('You have accepted the terms. Proceeding to payment...');
+            termsModal.style.display = 'none';
+
+            // You can redirect to the payment process page here
+            // For example: window.location.href = 'payment.html';
+        });
+
+        // Close modal if user clicks outside the modal content
+        window.addEventListener('click', function(event) {
+            if (event.target === termsModal) {
+                termsModal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

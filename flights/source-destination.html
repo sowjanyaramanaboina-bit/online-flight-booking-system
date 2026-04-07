@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Source - Destination - Flight Booking</title>
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('flight3.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        header {
+            background-color: ;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        main {
+            padding: 40px;
+            text-align: center;
+        }
+
+        form {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 8px;
+            display: inline-block;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+            font-size: 18px;
+        }
+
+        form select {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            border: 1px solid #4CAF50;
+            border-radius: 4px;
+        }
+
+        form button {
+            padding: 12px 20px;
+            font-size: 18px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            background-color: ;
+            color: rgb(18, 130, 210);
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Source - Destination Selection</h1>
+    </header>
+    <main>
+        <form id="source-destination-form">
+            <label for="source">Select Source:</label>
+            <select id="source" name="source" required>
+                <option value="">Select Source</option>
+                <option value="New York">New York</option>
+                <option value="Los Angeles">Los Angeles</option>
+                <option value="Chicago">Chicago</option>
+                <option value="San Francisco">San Francisco</option>
+                <option value="Miami">Miami</option>
+            </select>
+
+            <label for="destination">Select Destination:</label>
+            <select id="destination" name="destination" required>
+                <option value="">Select Destination</option>
+                <option value="London">London</option>
+                <option value="Paris">Paris</option>
+                <option value="Tokyo">Tokyo</option>
+                <option value="Dubai">Dubai</option>
+                <option value="Berlin">Berlin</option>
+            </select>
+
+            <button type="submit">Find Flights</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Flight Booking System</p>
+    </footer>
+
+    <script>
+        // JavaScript Code
+        document.getElementById('source-destination-form').addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent the default form submission
+
+            const source = document.getElementById('source').value;
+            const destination = document.getElementById('destination').value;
+
+            if (source && destination) {
+                // Alert with the selected source and destination
+                alert(`Searching for flights from ${source} to ${destination}.`);
+
+                // Redirect to the flight results page (You can create the flight results page next)
+                window.location.href = "available-flights.html"; // Redirect to the next page
+            } else {
+                alert("Please select both source and destination.");
+            }
+        });
+    </script>
+</body>
+</html>
+

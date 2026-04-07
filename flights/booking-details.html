@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Details</title>
+    <style>
+        /* CSS Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('flight10.jpg');
+            background-size: cover;
+            background-position: center;
+            color: rgb(11, 10, 10);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: ;
+            color: rgb(50, 164, 220);
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        main {
+            padding: 40px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            background-color: ;
+            color: rgb(18, 130, 210);
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Booking Details</h1>
+    </header>
+    <main>
+        <p>Your flight has been successfully booked!</p>
+        <p>Flight Number: AB123</p>
+        <p>Source: New York</p>
+        <p>Destination: Los Angeles</p>
+        <p>Total Payment: $100</p>
+        <button onclick="logout()">Logout</button>
+    </main>
+    <footer>
+        <p>&copy; 2025 Flight Booking System</p>
+    </footer>
+
+    <script>
+        // JavaScript Functionality
+        function logout() {
+            // Display a confirmation alert
+            alert("You have successfully logged out.");
+
+            // Redirect to logout page
+            window.location.href = 'logout.html';
+        }
+    </script>
+</body>
+</html>

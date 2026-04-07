@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d1dde3;
+}
+
+header {
+    background-color: #fac998;
+    color: rgb(230, 242, 248);
+    padding: 20px 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 0 auto;
+}
+
+form label {
+    margin-bottom: 5px;
+}
+
+form input, form select {
+    margin-bottom: 15px;
+    padding: 12px 15px; /* Increased padding for better appearance */
+    border: 2px solid #2078d6; /* Thicker border for the select */
+    font-size: 16px;
+    background-color: #ffffff; /* White background for a clean box look */
+    border-radius: 8px; /* Rounded corners for the box */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+form select:focus {
+    border-color: #10c2e2; /* Green border on focus */
+    outline: none; /* Remove the default outline */
+    box-shadow: 0 0 5px rgba(72, 182, 77, 0.5); /* Add a subtle shadow effect when focused */
+}
+
+form select option {
+    background-color: #1b8dd9; /* Light background for options */
+    color: #333; /* Dark text color for better contrast */
+}
+
+form select option:checked {
+    background-color: #4CAF50;
+    color: rgb(230, 242, 248); /* Lighter text for selected option */
+}
+
+form button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: rgb(35, 151, 200);
+    border: none;
+    cursor: pointer;
+    border-radius: 8px; /* Rounded button */
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+table {
+    width: 80%;
+    margin: 10px auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ae8585;
+}
+
+th, td {
+    padding: 5px;
+    text-align: center;
+}
+
+th {
+    background-color: #49bede;
+}
+
+footer {
+    background-color: #333;
+    color: rgb(18, 130, 210);
+    padding: 0px 0;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Removing bullets from any potential unordered lists */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}

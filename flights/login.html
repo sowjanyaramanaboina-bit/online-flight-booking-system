@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Booking System</title>
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('flight.jpg');
+            background-size: cover;
+            color: #fff;
+        }
+
+        header {
+            background-color: ;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 4px;
+            margin: 20px 0;
+        }
+
+        .box-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 0px;
+        }
+
+        .box {
+            background-color: ;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(240, 246, 248, 0.2);
+            max-width: 800px;
+            width: 100%;
+            text-align: left;
+        }
+
+        .box h3 {
+            color: #050e13;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: ;
+            color: rgb(14, 16, 17);
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Table Styling */
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: rgba(210, 204, 204, 0.5);
+            border-radius: 8px;
+        }
+
+        table td {
+            padding: 12px;
+            text-align: center;
+            color: #22b824;
+        }
+
+        table tr:nth-child(even) {
+            
+        }
+
+        table tr:hover {
+            background-color: #cb6d14;
+        }
+
+        /* Links Column Style */
+        .links a {
+            color: #d4bebe;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 8px 16px;
+            border-radius: 5px;
+            display: inline-block;
+            background-color: #2ECC71;
+            transition: background-color 0.3s ease;
+        }
+
+        .links a:hover {
+            background-color: #cc5413;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to the Flight Ticket Booking System</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Explore Our Features</h2>
+            <p>Book your next flight with ease! We provide a smooth, secure, and fast ticket booking process.</p>
+
+            <div class="box-container">
+                <div class="box">
+                    
+                    <table>
+                        <tbody>
+                            <tr>
+                                <th></th>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="registration.html">Go to Register</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="login.html">Go to Login</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="source-destination.html">Select Source-Destination</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="airport.html">View Airport Info</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="available-flights.html">See Available Flights</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="select-flight.html">Choose a Flight</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="ticket-selection.html">Select Ticket</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="term.html">Proceed with Terms</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="payment.html">Make Payment</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="booking-details.html">View Booking Details</a></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td><a href="logout.html">Logout</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Flight Booking System. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // JavaScript Code
+        document.addEventListener('DOMContentLoaded', function () {
+            // Example: Alert when a user clicks on a link
+            const links = document.querySelectorAll('.links a');
+            links.forEach(link => {
+                link.addEventListener('click', function (event) {
+                    alert('You clicked on: ' + event.target.textContent);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

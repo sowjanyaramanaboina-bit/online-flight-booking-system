@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Your Flight - Flight Booking</title>
+    <style>
+        /* CSS Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('flight4.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        header {
+            background-color: ;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        table {
+            width: 40%;
+            margin: 0px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 5px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            
+        }
+
+        tr:hover {
+            background-color: #ddd;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            background-color: ;
+            color: rgb(18, 130, 210);
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Select Your Flight</h1>
+    </header>
+
+    <main>
+        <section>
+            <p>Choose a flight from the list below.</p>
+
+            <div class="flight-list">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Flight Number</th>
+                            <th>Departure Time</th>
+                            <th>Arrival Time</th>
+                            <th>Class</th>
+                            <th>Seat Type</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Example Flight 1 -->
+                        <tr>
+                            <td>AB123</td>
+                            <td>10:00 AM</td>
+                            <td>12:00 PM</td>
+                            <td>AC</td>
+                            <td>Window</td>
+                            <td><button onclick="selectFlight('AB123')">Select</button></td>
+                        </tr>
+                        <!-- Example Flight 2 -->
+                        <tr>
+                            <td>XY456</td>
+                            <td>2:00 PM</td>
+                            <td>4:00 PM</td>
+                            <td>Non-AC</td>
+                            <td>Normal</td>
+                            <td><button onclick="selectFlight('XY456')">Select</button></td>
+                        </tr>
+                        <!-- Example Flight 3 -->
+                        <tr>
+                            <td>LM789</td>
+                            <td>6:00 PM</td>
+                            <td>8:00 PM</td>
+                            <td>AC</td>
+                            <td>Window</td>
+                            <td><button onclick="selectFlight('LM789')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>ABCD12</td>
+                            <td>11:00 AM</td>
+                            <td>03:00 AM</td>
+                            <td>AC</td>
+                            <td>Window</td>
+                            <td><button onclick="selectFlight('ABCD12')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>XYZ23</td>
+                            <td>10:00 AM</td>
+                            <td>12:30 PM</td>
+                            <td>NON-AC</td>
+                            <td>NORMAL</td>
+                            <td><button onclick="selectFlight('XYZ23')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>LMN56</td>
+                            <td>11:30 AM</td>
+                            <td>02:00 PM</td>
+                            <td>AC</td>
+                            <td>Window</td>
+                            <td><button onclick="selectFlight('LMN56')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>KA789</td>
+                            <td>01:00 AM</td>
+                            <td>03:30 PM</td>
+                            <td>NON-AC</td>
+                            <td>NORMAL</td>
+                            <td><button onclick="selectFlight('KA789')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>SSS12</td>
+                            <td>11:00 AM</td>
+                            <td>03:00 PM</td>
+                            <td>AC</td>
+                            <td>Window</td>
+                            <td><button onclick="selectFlight('SSS12')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>VJ123</td>
+                            <td>10:00 PM</td>
+                            <td>12:30 PM</td>
+                            <td>NON-AC</td>
+                            <td>NORMAL</td>
+                            <td><button onclick="selectFlight('VJ123')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>RP456</td>
+                            <td>11:30 PM</td>
+                            <td>02:00 PM</td>
+                            <td>AC</td>
+                            <td>Window</td>
+                            <td><button onclick="selectFlight('RP456')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>SV789</td>
+                            <td>01:00 PM</td>
+                            <td>03:30 PM</td>
+                            <td>NON-AC</td>
+                            <td>NORMAL</td>
+                            <td><button onclick="selectFlight('SV789')">Select</button></td>
+                        </tr>
+                        <tr>
+                            <td>SS012</td>
+                            <td>11:00 PM</td>
+                            <td>03:00 PM</td>
+                            <td>AC</td>
+                            <td>Window</td>
+                            <td><button onclick="selectFlight('SS012')">Select</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Flight Booking System</p>
+    </footer>
+
+    <script>
+        // Function to handle flight selection
+        function selectFlight(flightNumber) {
+            alert(`You have selected Flight ${flightNumber}`);
+            // Redirect to ticket selection page or other actions
+            window.location.href = "ticket-selection.html"; // Redirect to next page
+        }
+    </script>
+</body>
+</html>

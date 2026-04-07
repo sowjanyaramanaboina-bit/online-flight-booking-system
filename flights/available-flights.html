@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Flights</title>
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('flight.jpg');
+            background-size: cover;
+            background-position: center;
+            color: rgb(49, 41, 41);
+        }
+
+        header {
+            background-color: ssss;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        main {
+            padding: 40px;
+            text-align: center;
+        }
+
+        table {
+            width: 80%;
+            margin: 5px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #171414;
+            text-align: center;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+
+        }
+
+        tr:hover {
+            background-color: #ddd;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: rgb(255, 255, 255);
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            background-color: ;
+            color: rgb(18, 130, 210);
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Available Flights</h1>
+    </header>
+    <main>
+        <table id="flight-table">
+            <tr>
+                <th>Flight Number</th>
+                <th>Start Time</th>
+                <th>Destination Time</th>
+            </tr>
+            <tr>
+                <td>AB123</td>
+                <td>10:00 AM</td>
+                <td>12:30 PM</td>
+            </tr>
+            <tr>
+                <td>XY456</td>
+                <td>11:30 AM</td>
+                <td>02:00 PM</td>
+            </tr>
+            <tr>
+                <td>LM789</td>
+                <td>01:00 PM</td>
+                <td>03:30 PM</td>
+            </tr>
+            <tr>
+                <td>ABCD12</td>
+                <td>11:00 AM</td>
+                <td>03:00 PM</td>
+            </tr>
+            <tr>
+                <td>XYZ23</td>
+                <td>10:00 AM</td>
+                <td>12:30 PM</td>
+            </tr>
+            <tr>
+                <td>LMN56</td>
+                <td>11:30 AM</td>
+                <td>02:00 PM</td>
+            </tr>
+            <tr>
+                <td>KA789</td>
+                <td>01:00 PM</td>
+                <td>03:30 PM</td>
+            </tr>
+            <tr>
+                <td>SSS12</td>
+                <td>11:00 PM</td>
+                <td>03:00 PM</td>
+            </tr>
+            <tr>
+                <td>VJ123</td>
+                <td>10:00 PM</td>
+                <td>12:30 PM</td>
+            </tr>
+            <tr>
+                <td>RP456</td>
+                <td>11:30 PM</td>
+                <td>02:00 PM</td>
+            </tr>
+            <tr>
+                <td>SV789</td>
+                <td>01:00 PM</td>
+                <td>03:30 PM</td>
+            </tr>
+            <tr>
+                <td>SS012</td>
+                <td>11:00 PM</td>
+                <td>03:00 PM</td>
+            </tr>
+        </table>
+        <button onclick="selectFlight()">Select Flight</button>
+    </main>
+    <footer>
+        <p>&copy; 2025 Flight Booking System</p>
+    </footer>
+
+    <script>
+        // JavaScript to handle flight selection
+        function selectFlight() {
+            alert("You have selected a flight. Proceeding to flight details page.");
+            window.location.href = "select-flight.html";  // Redirect to the next page for flight details
+        }
+    </script>
+</body>
+</html>
